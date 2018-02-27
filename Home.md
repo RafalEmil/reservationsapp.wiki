@@ -7,3 +7,5 @@ Wykorzystane technologie:
 * serwer bazy danych: **MySQL 5.7.21**,
 * IDE: **IntelliJ IDEA 2017.3.4 (Ultimate Edition)**,
 * utworzenie bazy danych: **MySQL Workbench 6.3 (Community)**.
+
+Teoretycznie wszystkie założenia projektu zostały wykonane.
